@@ -1,0 +1,242 @@
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1100;
+}
+
+.dialog {
+  background: #2a2a2a;
+  border: 1px solid #444;
+  width: 480px;
+  max-width: 95vw;
+  max-height: 90vh;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.5);
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 12px;
+  background: linear-gradient(to bottom, #3a3a3a, #2a2a2a);
+  border-bottom: 1px solid #444;
+}
+
+.headerTitle {
+  color: #fff;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.closeBtn {
+  background: transparent;
+  border: none;
+  color: #999;
+  cursor: pointer;
+  padding: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.closeBtn:hover {
+  color: #fff;
+}
+
+.content {
+  padding: 12px;
+  overflow-y: auto;
+  flex: 1;
+}
+
+/* Top row with bitrate and size */
+.topRow {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.topField {
+  flex: 1;
+}
+
+.topField label {
+  display: block;
+  font-size: 11px;
+  color: #aaa;
+  margin-bottom: 4px;
+}
+
+.selectWrapper {
+  position: relative;
+}
+
+.selectWrapper select {
+  width: 100%;
+  padding: 6px 28px 6px 8px;
+  background: #1a1a1a;
+  border: 1px solid #444;
+  color: #fff;
+  font-size: 12px;
+  appearance: none;
+  cursor: pointer;
+}
+
+.selectWrapper svg {
+  position: absolute;
+  right: 8px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #888;
+  pointer-events: none;
+}
+
+.sizeInputs {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.sizeInputs input {
+  width: 70px;
+  padding: 6px 8px;
+  background: #1a1a1a;
+  border: 1px solid #444;
+  color: #fff;
+  font-size: 12px;
+  text-align: center;
+}
+
+.sizeInputs span {
+  color: #888;
+  font-size: 12px;
+}
+
+/* Sections */
+.section {
+  margin-bottom: 16px;
+}
+
+.section h3 {
+  font-size: 12px;
+  font-weight: 600;
+  color: #0099ff;
+  margin: 0 0 8px 0;
+  padding-bottom: 4px;
+  border-bottom: 1px solid #333;
+}
+
+/* Form rows */
+.formRow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.formRow label {
+  width: 130px;
+  font-size: 12px;
+  color: #ccc;
+  flex-shrink: 0;
+}
+
+.formRow .selectWrapper {
+  flex: 1;
+}
+
+/* Input with unit */
+.inputWithUnit {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.inputWithUnit input {
+  width: 80px;
+  padding: 6px 8px;
+  background: #1a1a1a;
+  border: 1px solid #444;
+  color: #fff;
+  font-size: 12px;
+}
+
+.inputWithUnit span {
+  font-size: 12px;
+  color: #888;
+}
+
+.inputWithUnit .selectWrapper {
+  flex: 1;
+}
+
+/* Checkbox row */
+.checkboxRow {
+  display: flex;
+  gap: 24px;
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px solid #333;
+}
+
+.checkbox {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+  font-size: 12px;
+  color: #ccc;
+}
+
+.checkbox input {
+  width: 14px;
+  height: 14px;
+  accent-color: #0066cc;
+}
+
+/* Footer */
+.footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  padding: 12px;
+  background: #252525;
+  border-top: 1px solid #444;
+}
+
+.saveBtn {
+  padding: 8px 20px;
+  background: linear-gradient(to bottom, #0077dd, #0055aa);
+  border: 1px solid #0066cc;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.1s ease;
+}
+
+.saveBtn:hover {
+  background: linear-gradient(to bottom, #0088ee, #0066bb);
+}
+
+.cancelBtn {
+  padding: 8px 20px;
+  background: linear-gradient(to bottom, #4a4a4a, #3a3a3a);
+  border: 1px solid #555;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.1s ease;
+}
+
+.cancelBtn:hover {
+  background: linear-gradient(to bottom, #5a5a5a, #4a4a4a);
+}

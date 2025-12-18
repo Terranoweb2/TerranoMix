@@ -1,0 +1,489 @@
+.thumbnailsContainer {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-width: 0;
+  background: var(--bg-secondary);
+}
+
+/* Color Filter Bar */
+.colorFilterBar {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  padding: 4px;
+  background: var(--bg-tertiary);
+  border-bottom: 1px solid var(--border-color);
+}
+
+.colorFilterBtn {
+  width: 20px;
+  height: 14px;
+  border: 1px solid rgba(0, 0, 0, 0.3);
+  cursor: pointer;
+  transition: transform 0.1s ease;
+}
+
+.colorFilterBtn:hover {
+  transform: scale(1.1);
+}
+
+.searchBtn {
+  margin-left: 4px;
+  padding: 2px 4px;
+  background: transparent;
+  border: none;
+  color: var(--text-muted);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.searchBtn:hover {
+  color: var(--text-primary);
+}
+
+/* Thumbnails Scroll */
+.thumbnailsScroll {
+  display: flex;
+  gap: 3px;
+  overflow-x: auto;
+  padding: 4px;
+  min-height: 130px;
+}
+
+.thumbnailsScroll::-webkit-scrollbar {
+  height: 4px;
+}
+
+.thumbnailsScroll::-webkit-scrollbar-track {
+  background: var(--bg-tertiary);
+}
+
+.thumbnailsScroll::-webkit-scrollbar-thumb {
+  background: var(--border-color);
+}
+
+/* Individual Thumbnail */
+.thumbnail {
+  flex-shrink: 0;
+  width: 150px;
+  background: #1a1a1a;
+  border: 1px solid #333333;
+  cursor: pointer;
+  transition: border-color 0.1s ease;
+}
+
+.thumbnail:hover {
+  border-color: #555555;
+}
+
+.thumbnail.selected {
+  border-color: var(--accent-primary);
+}
+
+.thumbnail.inProgram {
+  border-color: var(--program);
+}
+
+/* Thumbnail Header */
+.thumbnailHeader {
+  display: flex;
+  align-items: center;
+  padding: 4px 6px;
+  background: var(--accent-primary);
+  min-height: 22px;
+  gap: 6px;
+}
+
+.thumbnailHeader.program {
+  background: var(--program);
+}
+
+.sourceIndex {
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--bg-primary);
+}
+
+.sourceName {
+  flex: 1;
+  font-size: 11px;
+  font-weight: 500;
+  color: var(--bg-primary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.closeBtn {
+  padding: 0;
+  background: transparent;
+  border: none;
+  color: var(--bg-primary);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0.7;
+}
+
+.closeBtn:hover {
+  opacity: 1;
+}
+
+/* Thumbnail Preview */
+.thumbnailPreview {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  background: #000;
+  overflow: hidden;
+}
+
+.thumbnailVideo,
+.thumbnailImage {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.thumbnailColor {
+  width: 100%;
+  height: 100%;
+}
+
+.thumbnailPlaceholder {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-muted);
+  font-size: 10px;
+  text-transform: uppercase;
+}
+
+.progressBar {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: rgba(0, 0, 0, 0.5);
+}
+
+.progressFill {
+  height: 100%;
+  background: var(--streaming);
+}
+
+/* Control Rows */
+.controlsRow {
+  display: flex;
+  gap: 1px;
+  padding: 1px 2px;
+  background: var(--bg-panel);
+}
+
+.numBtn {
+  flex: 0 0 18px;
+  height: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--bg-tertiary);
+  border: 1px solid var(--border-color);
+  font-size: 10px;
+  color: var(--text-muted);
+  cursor: pointer;
+  transition: all 0.1s ease;
+}
+
+.numBtn:hover {
+  background: var(--bg-panel);
+  color: var(--text-primary);
+  border-color: var(--accent-primary);
+}
+
+.numBtnActive {
+  background: var(--accent-primary);
+  color: var(--bg-primary);
+  border-color: var(--accent-primary);
+}
+
+.numBtnActive:hover {
+  background: var(--accent-secondary);
+}
+
+.goBtn,
+.cutBtn {
+  flex: 1;
+  padding: 4px 6px;
+  background: var(--bg-tertiary);
+  border: 1px solid var(--border-color);
+  border-radius: 0;
+  color: var(--text-secondary);
+  font-size: 10px;
+  cursor: pointer;
+  transition: all 0.1s ease;
+}
+
+.goBtn:hover,
+.cutBtn:hover {
+  background: var(--bg-panel);
+  color: var(--text-primary);
+}
+
+.audioBtn {
+  flex: 1;
+  padding: 4px 6px;
+  background: var(--bg-tertiary);
+  border: 1px solid var(--border-color);
+  border-radius: 0;
+  color: var(--text-secondary);
+  font-size: 10px;
+  cursor: pointer;
+  transition: all 0.1s ease;
+}
+
+.audioBtn:hover {
+  background: var(--bg-panel);
+  color: var(--text-primary);
+}
+
+.audioBtn.audioActive {
+  background: var(--streaming);
+  color: var(--bg-primary);
+  border-color: var(--streaming);
+}
+
+.iconBtn {
+  flex: 0 0 22px;
+  height: 18px;
+  padding: 0;
+  background: var(--bg-tertiary);
+  border: 1px solid var(--border-color);
+  border-radius: 0;
+  color: var(--text-muted);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.1s ease;
+}
+
+.iconBtn:hover {
+  background: var(--bg-panel);
+  color: var(--text-primary);
+}
+
+/* Add Source Button */
+.addSourceContainer {
+  position: relative;
+  flex-shrink: 0;
+}
+
+.addSourceButton {
+  width: 80px;
+  height: 100%;
+  min-height: 110px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  background: var(--bg-tertiary);
+  border: 2px dashed var(--border-color);
+  color: var(--text-muted);
+  font-size: 11px;
+  cursor: pointer;
+  transition: all 0.1s ease;
+}
+
+.addSourceButton:hover {
+  border-color: var(--accent-primary);
+  color: var(--accent-primary);
+  background: rgba(0, 212, 255, 0.1);
+}
+
+.addMenu {
+  position: absolute;
+  bottom: 100%;
+  left: 0;
+  margin-bottom: 4px;
+  background: var(--bg-panel);
+  border: 1px solid var(--border-color);
+  padding: 4px;
+  min-width: 100px;
+  z-index: 100;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.addMenu button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  padding: 8px 10px;
+  background: transparent;
+  border: none;
+  color: var(--text-secondary);
+  font-size: 12px;
+  cursor: pointer;
+  transition: all 0.1s ease;
+}
+
+.addMenu button:hover {
+  background: var(--accent-primary);
+  color: var(--bg-primary);
+}
+
+/* Playback Controls */
+.playbackBtn {
+  flex: 1;
+  padding: 4px 8px;
+  background: var(--streaming);
+  border: 1px solid var(--streaming);
+  border-radius: 0;
+  color: white;
+  font-size: 10px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.1s ease;
+}
+
+.playbackBtn:hover {
+  background: #00cc00;
+  border-color: #00cc00;
+}
+
+.playbackBtn.playing {
+  background: var(--warning);
+  border-color: var(--warning);
+}
+
+.loopActive {
+  background: var(--accent-primary) !important;
+  color: var(--bg-primary) !important;
+  border-color: var(--accent-primary) !important;
+}
+
+/* Search bar in thumbnails */
+.searchBar {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px;
+  background: var(--bg-primary);
+  border: 1px solid var(--border-color);
+  margin-left: auto;
+}
+
+.searchInput {
+  width: 120px;
+  padding: 2px 6px;
+  background: transparent;
+  border: none;
+  color: var(--text-primary);
+  font-size: 11px;
+}
+
+.searchInput:focus {
+  outline: none;
+}
+
+.searchInput::placeholder {
+  color: var(--text-muted);
+}
+
+/* Preview/Program indicators on thumbnails */
+.inPreview {
+  border-color: var(--preview) !important;
+}
+
+.inPreview .thumbnailHeader {
+  background: var(--preview);
+}
+
+.thumbnailHeader.preview {
+  background: var(--preview);
+}
+
+/* Category indicator on thumbnails */
+.categoryIndicator {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 4px;
+  height: 100%;
+  z-index: 1;
+}
+
+.thumbnail {
+  position: relative;
+}
+
+/* Category context menu */
+.categoryMenu {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: var(--bg-panel);
+  border: 1px solid var(--border-color);
+  border-radius: 4px;
+  padding: 4px;
+  z-index: 200;
+  min-width: 140px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+}
+
+.categoryMenuItem {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  padding: 6px 10px;
+  background: none;
+  border: none;
+  color: var(--text-secondary);
+  font-size: 11px;
+  cursor: pointer;
+  border-radius: 2px;
+  transition: all 0.1s ease;
+}
+
+.categoryMenuItem:hover {
+  background: var(--bg-tertiary);
+  color: var(--text-primary);
+}
+
+.categoryMenuItem.active {
+  background: var(--accent-primary);
+  color: var(--bg-primary);
+}
+
+.categoryColorDot {
+  width: 12px;
+  height: 12px;
+  border-radius: 2px;
+  flex-shrink: 0;
+}
+
+.categoryMenuDivider {
+  height: 1px;
+  background: var(--border-color);
+  margin: 4px 0;
+}
+
+.menuBackdrop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 199;
+}

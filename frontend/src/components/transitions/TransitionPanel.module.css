@@ -1,0 +1,353 @@
+.transitionPanel {
+  display: flex;
+  flex-direction: column;
+  width: 130px;
+  min-width: 130px;
+  padding: 6px;
+  background: var(--bg-secondary);
+  flex-shrink: 0;
+  gap: 4px;
+}
+
+.quickPlayButton {
+  padding: 10px 6px;
+  background: var(--bg-tertiary);
+  border: 1px solid var(--border-color);
+  border-radius: 2px;
+  color: var(--text-primary);
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.1s ease;
+}
+
+.quickPlayButton:hover {
+  background: var(--accent-primary);
+  color: var(--bg-primary);
+  border-color: var(--accent-primary);
+}
+
+.transitionButtons {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+
+/* Dropdown wrapper */
+.dropdownWrapper {
+  position: relative;
+}
+
+/* Split button layout */
+.splitButton {
+  display: flex;
+}
+
+.splitButton .transitionButton {
+  flex: 1;
+  border-top-right-radius: 0;
+  border-bottom-right-radius: 0;
+  border-right: none;
+}
+
+.dropdownTrigger {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  padding: 0;
+  background: var(--bg-tertiary);
+  border: 1px solid var(--border-color);
+  border-top-right-radius: 2px;
+  border-bottom-right-radius: 2px;
+  color: var(--text-secondary);
+  cursor: pointer;
+  transition: all 0.1s ease;
+}
+
+.dropdownTrigger:hover {
+  background: var(--bg-panel);
+  color: var(--text-primary);
+}
+
+.dropdownTrigger.active {
+  background: var(--accent-primary);
+  color: var(--bg-primary);
+  border-color: var(--accent-primary);
+}
+
+/* Dropdown menu */
+.dropdownMenu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  z-index: 100;
+  background: var(--bg-tertiary);
+  border: 1px solid var(--border-color);
+  border-radius: 2px;
+  margin-top: 2px;
+  max-height: 200px;
+  overflow-y: auto;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.dropdownItem {
+  display: block;
+  width: 100%;
+  padding: 6px 10px;
+  background: none;
+  border: none;
+  color: var(--text-secondary);
+  font-size: 11px;
+  text-align: left;
+  cursor: pointer;
+  transition: all 0.1s ease;
+}
+
+.dropdownItem:hover {
+  background: var(--bg-panel);
+  color: var(--text-primary);
+}
+
+.dropdownItem.selected {
+  background: var(--accent-primary);
+  color: var(--bg-primary);
+}
+
+.transitionButton {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 10px;
+  background: var(--bg-tertiary);
+  border: 1px solid var(--border-color);
+  border-radius: 2px;
+  color: var(--text-secondary);
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.1s ease;
+}
+
+.transitionButton:hover {
+  background: var(--bg-panel);
+  color: var(--text-primary);
+}
+
+.transitionButton.active {
+  background: var(--accent-primary);
+  color: var(--bg-primary);
+  border-color: var(--accent-primary);
+}
+
+.transitionButton:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Cut button - full width, no dropdown */
+.cutButton {
+  border-radius: 2px;
+}
+
+.chevron {
+  opacity: 0.6;
+}
+
+/* Duration selector */
+.durationContainer {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 0;
+}
+
+.durationLabel {
+  font-size: 10px;
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+
+.durationSelect {
+  flex: 1;
+  padding: 4px 6px;
+  background: var(--bg-tertiary);
+  border: 1px solid var(--border-color);
+  border-radius: 2px;
+  color: var(--text-primary);
+  font-size: 11px;
+  cursor: pointer;
+}
+
+.durationSelect:focus {
+  outline: none;
+  border-color: var(--accent-primary);
+}
+
+.ftbButton {
+  padding: 10px 8px;
+  background: var(--bg-tertiary);
+  border: 1px solid var(--border-color);
+  border-radius: 2px;
+  color: var(--text-primary);
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.1s ease;
+}
+
+.ftbButton:hover {
+  background: var(--bg-panel);
+}
+
+.ftbButton.active {
+  background: #000;
+  color: var(--recording);
+  border-color: var(--recording);
+}
+
+.ftbButton.transitioning {
+  background: linear-gradient(to right, #000 50%, var(--bg-tertiary) 50%);
+  animation: ftbPulse 0.3s ease-in-out;
+}
+
+@keyframes ftbPulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.7; }
+}
+
+/* Scene Numbers Grid */
+.sceneGrid {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  margin-top: 4px;
+}
+
+.sceneRow {
+  display: flex;
+  gap: 1px;
+}
+
+.sceneBtn {
+  flex: 1;
+  padding: 8px 0;
+  background: var(--bg-tertiary);
+  border: 1px solid var(--border-color);
+  border-radius: 2px;
+  color: var(--text-secondary);
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.1s ease;
+}
+
+.sceneBtn:hover {
+  background: var(--bg-panel);
+  color: var(--text-primary);
+}
+
+.sceneBtn.active {
+  background: var(--accent-primary);
+  color: var(--bg-primary);
+}
+
+/* Vertical T-Bar (Fade Bar) */
+.tbarContainer {
+  position: relative;
+  margin-top: 8px;
+  height: 100px;
+  background: #1a1a1a;
+  border: 1px solid var(--border-color);
+  border-radius: 2px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.tbarTrack {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 8px;
+  height: calc(100% - 16px);
+  background: #0a0a0a;
+  border: 1px solid #333;
+  border-radius: 2px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column-reverse;
+}
+
+.tbarFill {
+  width: 100%;
+  background: var(--accent-primary);
+  transition: height 16ms linear;
+}
+
+.tbar {
+  position: absolute;
+  width: calc(100% - 8px);
+  height: calc(100% - 8px);
+  -webkit-appearance: slider-vertical;
+  appearance: slider-vertical;
+  writing-mode: vertical-lr;
+  direction: rtl;
+  background: transparent;
+  cursor: pointer;
+  opacity: 0;
+  z-index: 2;
+}
+
+.tbar::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 40px;
+  height: 12px;
+  background: var(--accent-primary);
+  border: none;
+  cursor: grab;
+}
+
+.tbar::-webkit-slider-thumb:active {
+  cursor: grabbing;
+}
+
+.tbarHandle {
+  position: absolute;
+  left: 4px;
+  right: 4px;
+  height: 10px;
+  background: linear-gradient(to bottom, #666 0%, #444 50%, #333 100%);
+  border: 1px solid #555;
+  border-radius: 2px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+  pointer-events: none;
+  transform: translateY(50%);
+  z-index: 1;
+}
+
+.tbarHandle::before {
+  content: '';
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: 60%;
+  height: 2px;
+  background: var(--accent-primary);
+  border-radius: 1px;
+}
+
+/* Quick Play transitioning state */
+.quickPlayButton.transitioning {
+  background: var(--streaming);
+  color: var(--bg-primary);
+  border-color: var(--streaming);
+}
+
+.quickPlayButton:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}

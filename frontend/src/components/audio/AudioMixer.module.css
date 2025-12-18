@@ -1,0 +1,249 @@
+.audioMixer {
+  display: flex;
+  flex-direction: column;
+  width: 200px;
+  min-width: 200px;
+  background: var(--bg-secondary);
+  border-left: 1px solid var(--border-color);
+  flex-shrink: 0;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 10px;
+  background: var(--accent-primary);
+  border-bottom: 1px solid var(--border-color);
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--bg-primary);
+}
+
+.headerIcon {
+  display: flex;
+  align-items: center;
+}
+
+.headerTitle {
+  flex: 1;
+}
+
+.settingsBtn {
+  padding: 2px;
+  background: transparent;
+  border: none;
+  color: var(--bg-primary);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0.8;
+}
+
+.settingsBtn:hover {
+  opacity: 1;
+}
+
+/* Content area with tabs and channels */
+.content {
+  display: flex;
+  flex: 1;
+}
+
+/* Vertical tabs on left side */
+.tabsVertical {
+  display: flex;
+  flex-direction: column;
+  background: var(--bg-tertiary);
+  border-right: 1px solid var(--border-color);
+  width: 24px;
+}
+
+.tabVertical {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 4px;
+  background: var(--bg-tertiary);
+  border: none;
+  border-bottom: 1px solid var(--border-color);
+  color: var(--text-muted);
+  cursor: pointer;
+  writing-mode: vertical-rl;
+  text-orientation: mixed;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.tabVertical:hover {
+  background: var(--bg-panel);
+  color: var(--text-primary);
+}
+
+.tabVertical.activeTab {
+  background: var(--accent-primary);
+  color: var(--bg-primary);
+}
+
+.tabText {
+  transform: rotate(180deg);
+}
+
+/* Channels */
+.channels {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  padding: 4px;
+  gap: 4px;
+  flex: 1;
+}
+
+.channelStrip {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  flex: 1;
+}
+
+.channelName {
+  font-size: 11px;
+  color: var(--accent-primary);
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  overflow: hidden;
+  max-width: 100%;
+  text-align: center;
+  font-weight: 600;
+}
+
+.meterContainer {
+  display: flex;
+  gap: 2px;
+  height: 80px;
+  width: 100%;
+  justify-content: center;
+}
+
+.meter {
+  width: 8px;
+  height: 100%;
+  background: var(--bg-tertiary);
+  border: 1px solid var(--border-color);
+  position: relative;
+  overflow: hidden;
+}
+
+.level {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  transition: height 0.05s ease;
+}
+
+.fader {
+  writing-mode: vertical-lr;
+  direction: rtl;
+  width: 16px;
+  height: 80px;
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+.fader::-webkit-slider-track {
+  width: 4px;
+  background: var(--bg-tertiary);
+  border: 1px solid var(--border-color);
+}
+
+.fader::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 12px;
+  height: 6px;
+  background: var(--accent-primary);
+  border: 1px solid var(--bg-primary);
+  cursor: grab;
+}
+
+.fader::-webkit-slider-thumb:active {
+  cursor: grabbing;
+}
+
+.channelControls {
+  display: flex;
+  gap: 2px;
+}
+
+.controlBtn {
+  padding: 2px;
+  background: var(--bg-tertiary);
+  border: 1px solid var(--border-color);
+  border-radius: 0;
+  color: var(--text-muted);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.1s ease;
+}
+
+.controlBtn:hover {
+  background: var(--bg-panel);
+  color: var(--text-primary);
+}
+
+.controlBtn.muted {
+  background: var(--recording);
+  color: white;
+  border-color: var(--recording);
+}
+
+.controlBtn.solo {
+  background: var(--warning);
+  color: var(--bg-primary);
+  border-color: var(--warning);
+}
+
+.volumeValue {
+  font-size: 11px;
+  color: var(--text-muted);
+}
+
+/* Bottom controls */
+.bottomControls {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px;
+  border-top: 1px solid var(--border-color);
+  background: var(--bg-tertiary);
+}
+
+.bottomBtn {
+  padding: 4px;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  color: var(--text-muted);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.bottomBtn:hover {
+  color: var(--text-primary);
+  background: var(--bg-panel);
+}
+
+.bottomDivider {
+  flex: 1;
+  height: 1px;
+  background: var(--border-color);
+}

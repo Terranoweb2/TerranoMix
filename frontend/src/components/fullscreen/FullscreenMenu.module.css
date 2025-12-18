@@ -1,0 +1,148 @@
+.menuContainer {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  z-index: 10000;
+}
+
+.menu {
+  min-width: 200px;
+  background: var(--bg-panel);
+  border: 1px solid var(--border-color);
+  border-radius: 4px;
+  box-shadow: var(--shadow-lg);
+  overflow: hidden;
+}
+
+.emptyMessage {
+  padding: 16px;
+  text-align: center;
+  color: var(--text-muted);
+  font-size: 12px;
+}
+
+.displayItem {
+  position: relative;
+}
+
+.displayButton {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  padding: 10px 12px;
+  background: transparent;
+  border: none;
+  color: var(--text-secondary);
+  font-size: 12px;
+  cursor: pointer;
+  text-align: left;
+  transition: all 0.1s ease;
+}
+
+.displayItem:hover .displayButton {
+  background: var(--bg-tertiary);
+  color: var(--text-primary);
+}
+
+.displayLabel {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.primaryBadge {
+  font-size: 10px;
+  color: var(--text-muted);
+}
+
+.displayResolution {
+  font-size: 10px;
+  color: var(--text-muted);
+  font-family: 'Consolas', monospace;
+}
+
+.arrow {
+  opacity: 0.5;
+}
+
+.displayItem:hover .arrow {
+  opacity: 1;
+}
+
+/* Submenu */
+.submenu {
+  position: absolute;
+  left: 100%;
+  top: 0;
+  min-width: 150px;
+  background: var(--bg-panel);
+  border: 1px solid var(--border-color);
+  border-radius: 4px;
+  box-shadow: var(--shadow-lg);
+  margin-left: 2px;
+  overflow: hidden;
+}
+
+.outputItem {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  padding: 8px 12px;
+  background: transparent;
+  border: none;
+  color: var(--text-secondary);
+  font-size: 12px;
+  cursor: pointer;
+  text-align: left;
+  transition: all 0.1s ease;
+}
+
+.outputItem:hover {
+  background: var(--accent-primary);
+  color: var(--bg-primary);
+}
+
+.outputItem.active {
+  background: var(--streaming);
+  color: white;
+}
+
+.outputItem.active:hover {
+  background: #00cc00;
+}
+
+.checkIcon {
+  flex-shrink: 0;
+}
+
+.outputItem:not(.active) .checkIcon {
+  visibility: hidden;
+}
+
+.divider {
+  height: 1px;
+  background: var(--border-color);
+  margin: 4px 0;
+}
+
+.closeItem {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  padding: 8px 12px;
+  background: transparent;
+  border: none;
+  color: var(--program);
+  font-size: 12px;
+  cursor: pointer;
+  text-align: left;
+  transition: all 0.1s ease;
+}
+
+.closeItem:hover {
+  background: var(--program);
+  color: white;
+}

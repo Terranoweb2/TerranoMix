@@ -1,0 +1,281 @@
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.dialog {
+  background: #1a1a2e;
+  border: 1px solid #444;
+  width: 700px;
+  max-width: 95vw;
+  max-height: 90vh;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.5);
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 12px;
+  background: linear-gradient(to bottom, #0066cc, #004499);
+  color: #fff;
+}
+
+.headerTitle {
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.closeBtn {
+  background: transparent;
+  border: none;
+  color: #fff;
+  cursor: pointer;
+  padding: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.closeBtn:hover {
+  color: #ccc;
+}
+
+.body {
+  display: flex;
+  flex: 1;
+  overflow: hidden;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 160px;
+  background: #0066cc;
+  padding: 4px 0;
+  overflow-y: auto;
+}
+
+.sidebarItem {
+  padding: 8px 12px;
+  color: #fff;
+  font-size: 12px;
+  cursor: pointer;
+  transition: background 0.1s ease;
+}
+
+.sidebarItem:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.sidebarItem.active {
+  background: #004499;
+  font-weight: 600;
+}
+
+/* Content */
+.content {
+  flex: 1;
+  background: #1a1a2e;
+  padding: 16px;
+  overflow-y: auto;
+}
+
+/* Tabs */
+.tabs {
+  display: flex;
+  gap: 4px;
+  margin-bottom: 20px;
+}
+
+.tab {
+  padding: 8px 24px;
+  background: #333;
+  border: none;
+  color: #aaa;
+  font-size: 12px;
+  cursor: pointer;
+  transition: all 0.1s ease;
+}
+
+.tab:hover {
+  background: #444;
+  color: #fff;
+}
+
+.tab.active {
+  background: #00aa00;
+  color: #fff;
+  font-weight: 600;
+}
+
+/* Form */
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.checkboxRow {
+  display: flex;
+  gap: 32px;
+  margin-bottom: 8px;
+}
+
+.checkbox {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #ccc;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.checkbox input {
+  width: 16px;
+  height: 16px;
+  accent-color: #0066cc;
+}
+
+.formRow {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.formRow label {
+  width: 120px;
+  text-align: right;
+  color: #ccc;
+  font-size: 12px;
+  padding-top: 6px;
+  flex-shrink: 0;
+}
+
+.dualSelect {
+  display: flex;
+  gap: 8px;
+  flex: 1;
+}
+
+.dualSelect .selectWrapper {
+  flex: 1;
+}
+
+.selectWrapper {
+  position: relative;
+  flex: 1;
+}
+
+.selectWrapper select {
+  width: 100%;
+  padding: 6px 28px 6px 8px;
+  background: #0066cc;
+  border: 1px solid #0088ee;
+  color: #fff;
+  font-size: 12px;
+  appearance: none;
+  cursor: pointer;
+}
+
+.selectWrapper svg {
+  position: absolute;
+  right: 8px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #fff;
+  pointer-events: none;
+}
+
+.inputWithHelp {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.numberInput {
+  width: 100px;
+  padding: 6px 8px;
+  background: #fff;
+  border: 1px solid #ccc;
+  color: #000;
+  font-size: 12px;
+}
+
+.helpText {
+  font-size: 11px;
+  color: #888;
+  line-height: 1.4;
+}
+
+/* Footer */
+.footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px;
+  background: #252525;
+  border-top: 1px solid #444;
+}
+
+.footerLeft {
+  display: flex;
+  gap: 4px;
+}
+
+.footerBtn {
+  padding: 6px 16px;
+  background: #0066cc;
+  border: 1px solid #0088ee;
+  color: #fff;
+  font-size: 12px;
+  cursor: pointer;
+  transition: all 0.1s ease;
+}
+
+.footerBtn:hover {
+  background: #0077dd;
+}
+
+.footerCenter {
+  display: flex;
+  align-items: center;
+}
+
+.footerRight {
+  display: flex;
+  gap: 8px;
+}
+
+.okBtn {
+  padding: 6px 24px;
+  background: linear-gradient(to bottom, #4a4a4a, #3a3a3a);
+  border: 1px solid #555;
+  color: #fff;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.okBtn:hover {
+  background: linear-gradient(to bottom, #5a5a5a, #4a4a4a);
+}
+
+.cancelBtn {
+  padding: 6px 24px;
+  background: linear-gradient(to bottom, #4a4a4a, #3a3a3a);
+  border: 1px solid #555;
+  color: #fff;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.cancelBtn:hover {
+  background: linear-gradient(to bottom, #5a5a5a, #4a4a4a);
+}

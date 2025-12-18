@@ -1,0 +1,106 @@
+.topMenuBar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 36px;
+  background: #2a2a2a;
+  border-bottom: 1px solid var(--border-color);
+  padding: 0;
+  -webkit-app-region: drag;
+}
+
+.leftSection {
+  display: flex;
+  align-items: center;
+  gap: 1px;
+  padding-left: 4px;
+  -webkit-app-region: no-drag;
+}
+
+.centerSection {
+  display: flex;
+  align-items: center;
+  gap: 1px;
+  -webkit-app-region: no-drag;
+}
+
+.menuButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  height: 28px;
+  padding: 0 14px;
+  background: #3a3a3a;
+  border: 1px solid #4a4a4a;
+  border-radius: 2px;
+  color: #cccccc;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.1s ease;
+  white-space: nowrap;
+}
+
+.menuButton:hover {
+  background: #4a4a4a;
+  color: #ffffff;
+}
+
+.menuButton:active,
+.menuButton.active {
+  background: var(--accent-primary);
+  color: var(--bg-primary);
+}
+
+.menuButtonContainer {
+  position: relative;
+}
+
+.helpButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 28px;
+  background: #3a3a3a;
+  border: 1px solid #4a4a4a;
+  border-radius: 2px;
+  color: #cccccc;
+  cursor: pointer;
+}
+
+.helpButton:hover {
+  background: #4a4a4a;
+  color: #ffffff;
+}
+
+/* Window Controls */
+.windowControls {
+  display: flex;
+  align-items: center;
+  height: 100%;
+  -webkit-app-region: no-drag;
+}
+
+.windowBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 46px;
+  height: 100%;
+  background: transparent;
+  border: none;
+  color: #cccccc;
+  cursor: pointer;
+  transition: background 0.1s ease;
+}
+
+.windowBtn:hover {
+  background: #4a4a4a;
+}
+
+.windowBtn.closeBtn:hover {
+  background: #e81123;
+  color: white;
+}

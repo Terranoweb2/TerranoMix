@@ -1,0 +1,128 @@
+.categoryBar {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  padding: 4px 8px;
+  background: var(--bg-secondary);
+  border-bottom: 1px solid var(--border-color);
+  position: relative;
+}
+
+.categoryButton {
+  min-width: 24px;
+  height: 20px;
+  padding: 0 6px;
+  border: none;
+  border-radius: 2px;
+  cursor: pointer;
+  transition: all 0.1s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.categoryButton:hover {
+  opacity: 0.85;
+  transform: scale(1.05);
+}
+
+.categoryButton.active {
+  box-shadow: 0 0 0 2px var(--text-primary);
+}
+
+.categoryButton.showAll {
+  background: #666;
+}
+
+.categoryLabel {
+  font-size: 10px;
+  font-weight: 600;
+  color: white;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.5);
+  white-space: nowrap;
+  padding: 0 2px;
+}
+
+.searchButton {
+  width: 24px;
+  height: 20px;
+  padding: 0;
+  background: var(--bg-tertiary);
+  border: 1px solid var(--border-color);
+  border-radius: 2px;
+  color: var(--text-secondary);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.1s ease;
+}
+
+.searchButton:hover {
+  background: var(--bg-panel);
+  color: var(--text-primary);
+}
+
+.searchButton.active {
+  background: var(--accent-primary);
+  color: var(--bg-primary);
+  border-color: var(--accent-primary);
+}
+
+.searchContainer {
+  display: flex;
+  align-items: center;
+  margin-left: 4px;
+  position: relative;
+}
+
+.searchInput {
+  width: 150px;
+  height: 20px;
+  padding: 0 24px 0 8px;
+  background: var(--bg-tertiary);
+  border: 1px solid var(--border-color);
+  border-radius: 2px;
+  color: var(--text-primary);
+  font-size: 11px;
+}
+
+.searchInput:focus {
+  outline: none;
+  border-color: var(--accent-primary);
+}
+
+.searchInput::placeholder {
+  color: var(--text-muted);
+}
+
+.clearSearch {
+  position: absolute;
+  right: 4px;
+  width: 16px;
+  height: 16px;
+  padding: 0;
+  background: none;
+  border: none;
+  color: var(--text-muted);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 2px;
+}
+
+.clearSearch:hover {
+  background: var(--bg-panel);
+  color: var(--text-primary);
+}
+
+/* Active category indicator line */
+.activeIndicator {
+  position: absolute;
+  bottom: 0;
+  left: 8px;
+  right: 8px;
+  height: 3px;
+  border-radius: 1px 1px 0 0;
+}

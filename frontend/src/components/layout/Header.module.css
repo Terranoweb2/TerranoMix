@@ -1,0 +1,172 @@
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 48px;
+  padding: 0 var(--spacing-md);
+  background: var(--bg-secondary);
+  border-bottom: 1px solid var(--border-color);
+  user-select: none;
+}
+
+.left {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-lg);
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+}
+
+.logoIcon {
+  width: 24px;
+  height: 24px;
+  color: var(--accent-primary);
+}
+
+.logoText {
+  font-size: 16px;
+  font-weight: 700;
+  background: linear-gradient(135deg, var(--accent-primary), var(--accent-secondary));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.projectName {
+  font-size: 13px;
+  color: var(--text-secondary);
+  padding: var(--spacing-xs) var(--spacing-sm);
+  background: var(--bg-tertiary);
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  transition: background 0.15s ease;
+}
+
+.projectName:hover {
+  background: var(--border-color);
+}
+
+.center {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-md);
+}
+
+.statusIndicators {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-lg);
+}
+
+.indicator {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-xs);
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--text-muted);
+  padding: var(--spacing-xs) var(--spacing-sm);
+  border-radius: var(--radius-sm);
+  transition: all 0.15s ease;
+}
+
+.indicator.active {
+  background: rgba(255, 71, 87, 0.1);
+  color: var(--text-primary);
+}
+
+.indicatorIcon {
+  width: 12px;
+  height: 12px;
+  fill: currentColor;
+}
+
+.indicatorIcon.recording {
+  color: var(--recording);
+  animation: pulse-recording 1s ease-in-out infinite;
+}
+
+.indicatorIcon.streaming {
+  color: var(--streaming);
+  animation: pulse-streaming 2s ease-in-out infinite;
+}
+
+@keyframes pulse-recording {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.4; }
+}
+
+@keyframes pulse-streaming {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.8; transform: scale(1.1); }
+}
+
+.duration {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 12px;
+  color: var(--recording);
+  margin-left: var(--spacing-xs);
+}
+
+.right {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-xs);
+}
+
+.iconButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: var(--radius-sm);
+  color: var(--text-secondary);
+  transition: all 0.15s ease;
+}
+
+.iconButton:hover {
+  background: var(--bg-tertiary);
+  color: var(--text-primary);
+}
+
+/* Pause Inputs Button */
+.pauseButton {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-xs);
+  padding: var(--spacing-xs) var(--spacing-md);
+  background: var(--bg-tertiary);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-sm);
+  color: var(--text-secondary);
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.pauseButton:hover {
+  background: var(--bg-panel);
+  color: var(--text-primary);
+  border-color: var(--accent-primary);
+}
+
+.pauseButton.paused {
+  background: var(--warning);
+  border-color: var(--warning);
+  color: #000;
+}
+
+.pauseButton.paused:hover {
+  background: #ffb347;
+  border-color: #ffb347;
+}

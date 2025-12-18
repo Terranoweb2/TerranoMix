@@ -1,0 +1,313 @@
+.bottomBarContainer {
+  display: flex;
+  flex-direction: column;
+}
+
+.bottomBar {
+  display: flex;
+  align-items: center;
+  height: 36px;
+  background: #2a2a2a;
+  border-top: 1px solid var(--border-color);
+  padding: 0 6px;
+  gap: 6px;
+}
+
+.leftSection {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+}
+
+.addInputBtn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  background: #3a3a3a;
+  border: 1px solid #4a4a4a;
+  border-radius: 2px;
+  color: #cccccc;
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.1s ease;
+}
+
+.addInputBtn:hover {
+  background: #4a4a4a;
+  color: #ffffff;
+}
+
+.settingsBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6px 10px;
+  background: #3a3a3a;
+  border: 1px solid #4a4a4a;
+  border-radius: 2px;
+  color: #888888;
+  cursor: pointer;
+}
+
+.settingsBtn:hover {
+  background: #4a4a4a;
+  color: #cccccc;
+}
+
+.buttonGroup {
+  display: flex;
+  align-items: center;
+  gap: 1px;
+}
+
+.groupLabel {
+  padding: 6px 10px;
+  background: #333333;
+  color: #888888;
+  font-size: 12px;
+  font-weight: 500;
+  border: 1px solid #4a4a4a;
+}
+
+.actionBtn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 14px;
+  background: #3a3a3a;
+  border: 1px solid #4a4a4a;
+  border-radius: 2px;
+  color: #cccccc;
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.1s ease;
+}
+
+.actionBtn:hover {
+  background: #4a4a4a;
+  color: #ffffff;
+}
+
+.stopBtn {
+  background: var(--recording);
+  color: white;
+  border-color: var(--recording);
+}
+
+.stopBtn:hover {
+  background: #cc3333;
+}
+
+.statusIndicator {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 6px;
+}
+
+.statusDot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #555555;
+}
+
+.statusDot.live {
+  background: var(--streaming);
+  animation: pulse 1s ease-in-out infinite;
+}
+
+.rightButtons {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+}
+
+.menuBtn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  background: #3a3a3a;
+  border: 1px solid #4a4a4a;
+  border-radius: 2px;
+  color: #cccccc;
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.1s ease;
+}
+
+.menuBtn:hover {
+  background: #4a4a4a;
+  color: #ffffff;
+}
+
+.farRightSection {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 2px;
+}
+
+.overlayLabel {
+  padding: 0 10px;
+  color: #888888;
+  font-size: 12px;
+}
+
+.viewBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6px 8px;
+  background: transparent;
+  border: none;
+  color: #666666;
+  cursor: pointer;
+}
+
+.viewBtn:hover {
+  color: #cccccc;
+}
+
+/* Status Bar */
+.statusBar {
+  display: flex;
+  align-items: center;
+  height: 24px;
+  background: #1a1a1a;
+  border-top: 1px solid #333333;
+  padding: 0 10px;
+  gap: 16px;
+}
+
+.statusResolution {
+  font-size: 12px;
+  color: var(--streaming);
+  font-weight: 600;
+}
+
+.statusLabel {
+  font-size: 11px;
+  color: #888888;
+  background: #333333;
+  padding: 2px 6px;
+}
+
+.statusItem {
+  font-size: 11px;
+  color: #888888;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}
+
+/* Dropdown Container */
+.dropdownContainer {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.dropdownArrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6px 6px;
+  background: #3a3a3a;
+  border: 1px solid #4a4a4a;
+  border-left: none;
+  border-radius: 0 2px 2px 0;
+  color: #888888;
+  cursor: pointer;
+  transition: all 0.1s ease;
+}
+
+.dropdownArrow:hover {
+  background: #4a4a4a;
+  color: #cccccc;
+}
+
+.dropdownMenu {
+  position: absolute;
+  bottom: 100%;
+  left: 0;
+  margin-bottom: 4px;
+  background: #2a2a2a;
+  border: 1px solid #444;
+  min-width: 180px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+  z-index: 100;
+}
+
+.menuSection {
+  padding: 4px 0;
+}
+
+.menuHeader {
+  padding: 6px 12px;
+  font-size: 11px;
+  font-weight: 600;
+  color: #888;
+  background: #333;
+  border-bottom: 1px solid #444;
+}
+
+.menuItem {
+  display: block;
+  width: 100%;
+  padding: 6px 12px;
+  background: transparent;
+  border: none;
+  color: #ccc;
+  font-size: 12px;
+  text-align: left;
+  cursor: pointer;
+  transition: all 0.1s ease;
+}
+
+.menuItem:hover {
+  background: #3a3a3a;
+  color: #fff;
+}
+
+.menuItem.active {
+  background: #0066cc;
+  color: #fff;
+}
+
+.menuDivider {
+  height: 1px;
+  background: #444;
+  margin: 4px 0;
+}
+
+/* Label button (for MultiCorder, PlayList) */
+.labelBtn {
+  display: flex;
+  align-items: center;
+  padding: 6px 12px;
+  background: #3a3a3a;
+  border: 1px solid #4a4a4a;
+  border-radius: 2px;
+  color: #cccccc;
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.1s ease;
+}
+
+.labelBtn:hover {
+  background: #4a4a4a;
+  color: #ffffff;
+}

@@ -1,0 +1,171 @@
+.timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 8px;
+  background: var(--bg-secondary);
+  border-top: 1px solid var(--border-color);
+}
+
+/* Timecode Display */
+.timecodeDisplay {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-family: 'Consolas', 'Monaco', monospace;
+  font-size: 18px;
+  color: var(--text-primary);
+  padding: 4px 0;
+}
+
+.currentTime {
+  color: var(--accent-primary);
+  font-weight: 600;
+}
+
+.markIn {
+  color: var(--text-secondary);
+}
+
+.duration {
+  color: var(--text-secondary);
+}
+
+.separator {
+  color: var(--text-muted);
+}
+
+/* Progress Bar */
+.progressContainer {
+  padding: 4px 0;
+}
+
+.progressBar {
+  position: relative;
+  height: 20px;
+  cursor: pointer;
+  padding: 6px 0;
+}
+
+.progressTrack {
+  position: relative;
+  height: 8px;
+  background: var(--bg-tertiary);
+  border-radius: 4px;
+  overflow: visible;
+}
+
+.progressFill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--accent-primary), var(--streaming));
+  border-radius: 4px;
+  transition: width 0.05s linear;
+}
+
+.progressHandle {
+  position: absolute;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: 14px;
+  height: 14px;
+  background: var(--accent-primary);
+  border: 2px solid white;
+  border-radius: 50%;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+  transition: transform 0.1s ease;
+}
+
+.progressBar:hover .progressHandle {
+  transform: translate(-50%, -50%) scale(1.2);
+}
+
+/* Controls */
+.controls {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 0;
+}
+
+.controlBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  background: var(--bg-tertiary);
+  border: 1px solid var(--border-color);
+  border-radius: 4px;
+  color: var(--text-secondary);
+  cursor: pointer;
+  transition: all 0.1s ease;
+}
+
+.controlBtn:hover {
+  background: var(--bg-panel);
+  color: var(--text-primary);
+  border-color: var(--accent-primary);
+}
+
+.controlBtn.active {
+  background: var(--accent-primary);
+  color: var(--bg-primary);
+  border-color: var(--accent-primary);
+}
+
+.playBtn {
+  width: 36px;
+  height: 36px;
+  background: var(--streaming);
+  color: white;
+  border-color: var(--streaming);
+}
+
+.playBtn:hover {
+  background: #00cc00;
+  border-color: #00cc00;
+}
+
+.speedLabel {
+  margin-left: auto;
+  font-size: 11px;
+  color: var(--text-muted);
+  padding: 0 8px;
+}
+
+.playLargeBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  background: var(--streaming);
+  border: none;
+  border-radius: 4px;
+  color: white;
+  cursor: pointer;
+  transition: all 0.1s ease;
+}
+
+.playLargeBtn:hover {
+  background: #00cc00;
+  transform: scale(1.05);
+}
+
+/* Mark In/Out Indicators on progress bar */
+.markIndicator {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: var(--program);
+}
+
+.markIn {
+  left: 0;
+}
+
+.markOut {
+  right: 0;
+}

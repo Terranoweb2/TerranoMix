@@ -1,0 +1,161 @@
+.previewProgram {
+  display: flex;
+  flex: 1;
+  gap: 0;
+  background: var(--bg-primary);
+  min-height: 0;
+  padding: 4px;
+}
+
+.windowContainer {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.windowHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 4px 10px;
+  background: var(--preview);
+  min-height: 26px;
+}
+
+.windowHeader.program {
+  background: var(--program);
+}
+
+.headerLeft {
+  display: flex;
+  align-items: center;
+}
+
+.headerRight {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.headerIcon {
+  color: var(--bg-primary);
+  opacity: 0.8;
+  cursor: pointer;
+}
+
+.headerIcon:hover {
+  opacity: 1;
+}
+
+.sceneName {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--bg-primary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.sceneNumber {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--bg-primary);
+  margin-right: 8px;
+}
+
+.windowLabel {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: var(--bg-primary);
+  opacity: 0.8;
+  margin-left: 8px;
+  padding: 2px 6px;
+  background: rgba(0, 0, 0, 0.2);
+  border-radius: 2px;
+}
+
+.window {
+  position: relative;
+  background: #000;
+  border: 2px solid var(--preview);
+  border-top: none;
+  overflow: hidden;
+  aspect-ratio: 16 / 9;
+}
+
+.programWindow {
+  border-color: var(--program);
+}
+
+.videoOutput {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+}
+
+.noSource {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-muted);
+  font-size: 12px;
+}
+
+.sourceVideo,
+.sourceImage,
+.colorSource {
+  position: absolute;
+  object-fit: contain;
+}
+
+.sourceVideo {
+  background: #000;
+}
+
+.colorSource {
+  width: 100%;
+  height: 100%;
+}
+
+/* Transition layer for animated transitions */
+.transitionLayer {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+}
+
+/* Overlay channel container */
+.overlayChannel {
+  position: absolute;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+}
+
+/* FTB (Fade to Black) overlay */
+.ftbOverlay {
+  position: absolute;
+  inset: 0;
+  background: #000;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  z-index: 200;
+  pointer-events: none;
+}
+
+.ftbOverlay.ftbActive {
+  opacity: 1;
+}
+
+.ftbOverlay.ftbTransitioning {
+  animation: ftbFade 0.3s ease;
+}
+
+@keyframes ftbFade {
+  0% { opacity: 0; }
+  100% { opacity: 1; }
+}

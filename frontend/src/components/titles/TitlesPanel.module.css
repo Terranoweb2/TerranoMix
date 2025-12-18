@@ -1,0 +1,211 @@
+.panel {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.header h3 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.headerActions {
+  display: flex;
+  gap: 4px;
+}
+
+.addButton,
+.hideAllButton {
+  width: 28px;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--bg-tertiary);
+  border: 1px solid var(--border-color);
+  color: var(--text-secondary);
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+
+.addButton:hover {
+  background: var(--accent-primary);
+  border-color: var(--accent-primary);
+  color: var(--bg-primary);
+}
+
+.hideAllButton:hover {
+  border-color: var(--accent-secondary);
+  color: var(--accent-secondary);
+}
+
+.titlesList {
+  flex: 1;
+  overflow-y: auto;
+  padding: 8px;
+}
+
+.emptyState {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 32px 16px;
+  color: var(--text-muted);
+  text-align: center;
+  gap: 12px;
+}
+
+.emptyState p {
+  font-size: 13px;
+}
+
+.emptyState button {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 16px;
+  background: var(--accent-primary);
+  border: none;
+  color: var(--bg-primary);
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: all 0.15s;
+}
+
+.emptyState button:hover {
+  filter: brightness(1.1);
+}
+
+.titleItem {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px;
+  background: var(--bg-tertiary);
+  border: 1px solid var(--border-color);
+  border-radius: 6px;
+  margin-bottom: 6px;
+  transition: all 0.15s;
+}
+
+.titleItem:hover {
+  border-color: var(--text-muted);
+}
+
+.titleItem.visible {
+  border-color: var(--accent-primary);
+  background: rgba(0, 212, 255, 0.05);
+}
+
+.titleItem.active {
+  border-color: var(--accent-primary);
+}
+
+.visibilityButton {
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  border: none;
+  color: var(--text-muted);
+  cursor: pointer;
+  border-radius: 4px;
+  transition: all 0.15s;
+}
+
+.visibilityButton:hover {
+  background: var(--bg-secondary);
+  color: var(--text-primary);
+}
+
+.titleItem.visible .visibilityButton {
+  color: var(--accent-primary);
+}
+
+.titleInfo {
+  flex: 1;
+  min-width: 0;
+  cursor: pointer;
+}
+
+.titleName {
+  display: block;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--text-primary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.titlePreview {
+  display: block;
+  font-size: 11px;
+  color: var(--text-muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  margin-top: 2px;
+}
+
+.titleActions {
+  display: flex;
+  gap: 2px;
+  opacity: 0;
+  transition: opacity 0.15s;
+}
+
+.titleItem:hover .titleActions {
+  opacity: 1;
+}
+
+.titleActions button {
+  width: 28px;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  border: none;
+  color: var(--text-muted);
+  cursor: pointer;
+  border-radius: 4px;
+  transition: all 0.15s;
+}
+
+.titleActions button:hover {
+  background: var(--bg-secondary);
+  color: var(--text-primary);
+}
+
+.titleActions .deleteButton:hover {
+  color: var(--accent-secondary);
+}
+
+.quickActions {
+  padding: 8px 12px;
+  border-top: 1px solid var(--border-color);
+}
+
+.hint {
+  font-size: 10px;
+  color: var(--text-muted);
+}

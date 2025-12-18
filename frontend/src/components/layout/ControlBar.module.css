@@ -1,0 +1,268 @@
+.controlBar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 64px;
+  padding: 0 var(--spacing-md);
+  background: var(--bg-secondary);
+  border-top: 1px solid var(--border-color);
+}
+
+.section {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-md);
+}
+
+.sectionLabel {
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--text-muted);
+}
+
+.transitionButtons {
+  display: flex;
+  gap: var(--spacing-xs);
+}
+
+.transitionBtn {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-xs);
+  padding: var(--spacing-xs) var(--spacing-sm);
+  border-radius: var(--radius-sm);
+  font-size: 12px;
+  color: var(--text-secondary);
+  background: var(--bg-tertiary);
+  border: 1px solid var(--border-color);
+  transition: all 0.15s ease;
+}
+
+.transitionBtn:hover {
+  border-color: var(--accent-primary);
+  color: var(--text-primary);
+}
+
+.transitionBtn.active {
+  background: var(--accent-primary);
+  border-color: var(--accent-primary);
+  color: var(--bg-primary);
+}
+
+.transitionDuration {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+}
+
+.transitionDuration label {
+  font-size: 11px;
+  color: var(--text-muted);
+}
+
+.durationSelect {
+  position: relative;
+}
+
+.durationSelect select {
+  appearance: none;
+  padding: var(--spacing-xs) var(--spacing-lg) var(--spacing-xs) var(--spacing-sm);
+  font-size: 12px;
+  background: var(--bg-tertiary);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-sm);
+  color: var(--text-primary);
+  cursor: pointer;
+}
+
+.durationSelect select:focus {
+  outline: none;
+  border-color: var(--accent-primary);
+}
+
+.selectIcon {
+  position: absolute;
+  right: var(--spacing-xs);
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--text-muted);
+  pointer-events: none;
+}
+
+/* Main Controls */
+.mainControls {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-md);
+}
+
+.transitionExecute {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  padding: var(--spacing-sm) var(--spacing-lg);
+  border-radius: var(--radius-md);
+  font-size: 14px;
+  font-weight: 600;
+  background: var(--bg-tertiary);
+  border: 2px solid var(--border-color);
+  color: var(--text-muted);
+  transition: all 0.15s ease;
+}
+
+.transitionExecute:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.transitionExecute.ready {
+  border-color: var(--accent-primary);
+  color: var(--accent-primary);
+  animation: pulse-border 2s ease-in-out infinite;
+}
+
+.transitionExecute.ready:hover {
+  background: var(--accent-primary);
+  color: var(--bg-primary);
+}
+
+@keyframes pulse-border {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(0, 212, 255, 0.4); }
+  50% { box-shadow: 0 0 0 4px rgba(0, 212, 255, 0); }
+}
+
+.controlSeparator {
+  width: 1px;
+  height: 32px;
+  background: var(--border-color);
+}
+
+.controlBtn {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  padding: var(--spacing-sm) var(--spacing-md);
+  border-radius: var(--radius-md);
+  font-size: 13px;
+  font-weight: 600;
+  transition: all 0.15s ease;
+}
+
+.recordBtn {
+  background: var(--bg-tertiary);
+  border: 1px solid var(--border-color);
+  color: var(--text-secondary);
+}
+
+.recordBtn:hover {
+  border-color: var(--recording);
+  color: var(--recording);
+}
+
+.recordBtn.active {
+  background: var(--recording);
+  border-color: var(--recording);
+  color: white;
+  animation: pulse-record 1.5s ease-in-out infinite;
+}
+
+@keyframes pulse-record {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(255, 71, 87, 0.4); }
+  50% { box-shadow: 0 0 0 6px rgba(255, 71, 87, 0); }
+}
+
+.streamBtn {
+  background: var(--bg-tertiary);
+  border: 1px solid var(--border-color);
+  color: var(--text-secondary);
+}
+
+.streamBtn:hover {
+  border-color: var(--streaming);
+  color: var(--streaming);
+}
+
+.streamBtn.active {
+  background: var(--streaming);
+  border-color: var(--streaming);
+  color: var(--bg-primary);
+}
+
+.settingsBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: var(--radius-md);
+  background: var(--bg-tertiary);
+  border: 1px solid var(--border-color);
+  color: var(--text-secondary);
+  transition: all 0.15s ease;
+}
+
+.settingsBtn:hover {
+  border-color: var(--accent-primary);
+  color: var(--accent-primary);
+}
+
+.recordSettingsBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: var(--radius-md);
+  background: var(--bg-tertiary);
+  border: 1px solid var(--border-color);
+  color: var(--text-secondary);
+  transition: all 0.15s ease;
+}
+
+.recordSettingsBtn:hover {
+  border-color: var(--recording);
+  color: var(--recording);
+}
+
+/* Status Indicators */
+.statusIndicators {
+  display: flex;
+  gap: var(--spacing-md);
+}
+
+.statusItem {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-xs);
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--text-muted);
+}
+
+.statusLed {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--text-muted);
+  transition: all 0.15s ease;
+}
+
+.statusLed.recording {
+  background: var(--recording);
+  box-shadow: 0 0 8px var(--recording);
+  animation: led-pulse 1s ease-in-out infinite;
+}
+
+.statusLed.streaming {
+  background: var(--streaming);
+  box-shadow: 0 0 8px var(--streaming);
+}
+
+@keyframes led-pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}

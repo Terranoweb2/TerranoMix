@@ -1,0 +1,129 @@
+═══════════════════════════════════════════════════════════
+    TERRANOMIX - INFORMATIONS D'ACCÈS VPS
+═══════════════════════════════════════════════════════════
+
+📅 Date de Déploiement: 17 Décembre 2025
+✅ Statut: OPÉRATIONNEL
+
+═══════════════════════════════════════════════════════════
+🌐 ACCÈS WEB
+═══════════════════════════════════════════════════════════
+
+Frontend (Application Web):
+  → http://72.61.198.188
+
+Backend API:
+  → http://72.61.198.188/api
+  → Health Check: http://72.61.198.188/api/health
+
+WebSocket:
+  → ws://72.61.198.188/socket.io
+
+═══════════════════════════════════════════════════════════
+📡 STREAMING RTMP
+═══════════════════════════════════════════════════════════
+
+Serveur RTMP:
+  → rtmp://72.61.198.188/live
+
+Configuration OBS Studio:
+  - Service: Personnalisé
+  - Serveur: rtmp://72.61.198.188/live
+  - Clé de Stream: [votre-clé]
+
+Test FFmpeg:
+  ffmpeg -re -i video.mp4 -c:v libx264 -c:a aac \
+    -f flv rtmp://72.61.198.188/live/test
+
+═══════════════════════════════════════════════════════════
+🔐 ACCÈS SSH
+═══════════════════════════════════════════════════════════
+
+Connexion:
+  ssh root@72.61.198.188
+
+Mot de passe:
+  Garo@97548441
+
+Emplacement Application:
+  /opt/terranomix/
+
+═══════════════════════════════════════════════════════════
+⚙️ COMMANDES UTILES
+═══════════════════════════════════════════════════════════
+
+Gérer le Backend:
+  pm2 status                    # Voir le statut
+  pm2 logs terranomix-backend   # Voir les logs
+  pm2 restart terranomix-backend # Redémarrer
+  pm2 stop terranomix-backend    # Arrêter
+  pm2 start terranomix-backend   # Démarrer
+
+Gérer Nginx:
+  systemctl status nginx        # Statut
+  systemctl restart nginx       # Redémarrer
+  systemctl reload nginx        # Recharger config
+  nginx -t                      # Tester config
+
+Logs:
+  pm2 logs                      # Logs PM2
+  tail -f /var/log/nginx/access.log    # Logs Nginx
+  tail -f /opt/terranomix/logs/backend-out.log  # Logs Backend
+
+═══════════════════════════════════════════════════════════
+📊 PORTS OUVERTS
+═══════════════════════════════════════════════════════════
+
+  22   → SSH
+  80   → HTTP (Frontend + API)
+  443  → HTTPS (configuré mais pas encore utilisé)
+  1935 → RTMP (Streaming)
+  3001 → Backend (accessible via proxy)
+
+═══════════════════════════════════════════════════════════
+🚀 RE-DÉPLOIEMENT RAPIDE
+═══════════════════════════════════════════════════════════
+
+Depuis Windows:
+  .\DEPLOY.bat
+
+Ou manuellement:
+  1. Construire: npm run build (backend + frontend)
+  2. Archiver: tar -czf update.tar.gz backend/dist frontend/dist
+  3. Uploader: scp update.tar.gz root@72.61.198.188:/opt/terranomix/
+  4. Déployer: ssh root@72.61.198.188 "cd /opt/terranomix &&
+                tar -xzf update.tar.gz && pm2 restart all"
+
+═══════════════════════════════════════════════════════════
+🔧 CONFIGURATION
+═══════════════════════════════════════════════════════════
+
+Services Installés:
+  ✅ Ubuntu 24.04 LTS
+  ✅ Node.js v20.19.6
+  ✅ NPM 10.8.2
+  ✅ Nginx 1.24.0 (+ module RTMP)
+  ✅ FFmpeg 6.1.1
+  ✅ PM2 6.0.14
+
+Structure:
+  /opt/terranomix/
+  ├── backend/          # Backend Node.js
+  ├── frontend/         # Frontend React
+  ├── logs/             # Logs applicatifs
+  └── ecosystem.config.js  # Config PM2
+
+═══════════════════════════════════════════════════════════
+📝 NOTES IMPORTANTES
+═══════════════════════════════════════════════════════════
+
+1. L'application démarre automatiquement au boot du serveur
+2. PM2 gère le redémarrage automatique en cas de crash
+3. Les logs sont conservés dans /opt/terranomix/logs/
+4. Le streaming RTMP est accessible sans authentification
+   (À sécuriser en production)
+5. Le pare-feu UFW est activé et configuré
+
+═══════════════════════════════════════════════════════════
+✅ DÉPLOIEMENT RÉUSSI - TOUS LES SYSTÈMES OPÉRATIONNELS
+═══════════════════════════════════════════════════════════

@@ -1,0 +1,138 @@
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10000;
+}
+
+.dialog {
+  width: 450px;
+  background: #2d2d30;
+  border: 1px solid #3f3f46;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.5);
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px;
+  background: #007acc;
+  color: white;
+}
+
+.headerIcon {
+  width: 20px;
+  height: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.logoGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2px;
+  width: 14px;
+  height: 14px;
+}
+
+.logoGrid div {
+  background: white;
+}
+
+.headerTitle {
+  flex: 1;
+  font-size: 13px;
+  font-weight: 400;
+}
+
+.closeBtn {
+  padding: 4px;
+  background: transparent;
+  border: none;
+  color: white;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0.8;
+}
+
+.closeBtn:hover {
+  opacity: 1;
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.content {
+  padding: 20px;
+}
+
+.description {
+  margin: 0 0 16px 0;
+  font-size: 13px;
+  color: #cccccc;
+  text-align: center;
+}
+
+.formatSelect {
+  width: 100%;
+  padding: 10px 12px;
+  background: #1e1e1e;
+  border: 1px solid #3f3f46;
+  color: #cccccc;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.formatSelect:focus {
+  outline: none;
+  border-color: #007acc;
+}
+
+.formatSelect option {
+  padding: 8px;
+  background: #1e1e1e;
+}
+
+.footer {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  padding: 16px 20px;
+  background: #252526;
+  border-top: 1px solid #3f3f46;
+}
+
+.okBtn,
+.cancelBtn {
+  min-width: 80px;
+  padding: 6px 16px;
+  font-size: 13px;
+  border: 1px solid #3f3f46;
+  cursor: pointer;
+  transition: all 0.1s ease;
+}
+
+.okBtn {
+  background: #0e639c;
+  color: white;
+  border-color: #0e639c;
+}
+
+.okBtn:hover {
+  background: #1177bb;
+  border-color: #1177bb;
+}
+
+.cancelBtn {
+  background: #3c3c3c;
+  color: #cccccc;
+}
+
+.cancelBtn:hover {
+  background: #4c4c4c;
+}

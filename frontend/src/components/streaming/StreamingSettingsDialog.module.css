@@ -1,0 +1,487 @@
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.dialog {
+  background: #2a2a2a;
+  border: 1px solid #444;
+  width: 520px;
+  max-width: 95vw;
+  max-height: 90vh;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.5);
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 12px;
+  background: linear-gradient(to bottom, #3a3a3a, #2a2a2a);
+  border-bottom: 1px solid #444;
+}
+
+.headerTitle {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.closeBtn {
+  background: transparent;
+  border: none;
+  color: #999;
+  cursor: pointer;
+  padding: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.closeBtn:hover {
+  color: #fff;
+}
+
+.content {
+  padding: 12px;
+  overflow-y: auto;
+  flex: 1;
+}
+
+/* Profile row */
+.profileRow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.profileRow label {
+  width: 80px;
+  font-size: 12px;
+  color: #ccc;
+}
+
+.profileSelect {
+  flex: 1;
+  position: relative;
+}
+
+.profileSelect select {
+  width: 100%;
+  padding: 6px 28px 6px 8px;
+  background: #1a1a1a;
+  border: 1px solid #444;
+  color: #fff;
+  font-size: 12px;
+  appearance: none;
+  cursor: pointer;
+}
+
+.profileSelect svg {
+  position: absolute;
+  right: 8px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #888;
+  pointer-events: none;
+}
+
+.actionBtn {
+  padding: 6px 12px;
+  background: linear-gradient(to bottom, #4a4a4a, #3a3a3a);
+  border: 1px solid #555;
+  color: #fff;
+  font-size: 11px;
+  cursor: pointer;
+  transition: all 0.1s ease;
+}
+
+.actionBtn:hover {
+  background: linear-gradient(to bottom, #5a5a5a, #4a4a4a);
+}
+
+/* Channel tabs */
+.channelTabs {
+  display: flex;
+  gap: 2px;
+  margin-bottom: 16px;
+}
+
+.channelTab {
+  flex: 1;
+  padding: 8px 16px;
+  background: #3a3a3a;
+  border: 1px solid #444;
+  color: #aaa;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.1s ease;
+}
+
+.channelTab:hover {
+  background: #4a4a4a;
+  color: #fff;
+}
+
+.channelTab.active {
+  background: #0066cc;
+  border-color: #0066cc;
+  color: #fff;
+}
+
+/* Form rows */
+.formRow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.formRow label {
+  width: 120px;
+  font-size: 12px;
+  color: #ccc;
+  flex-shrink: 0;
+}
+
+.selectWrapper {
+  position: relative;
+  flex: 1;
+}
+
+.selectWrapper select {
+  width: 100%;
+  padding: 6px 28px 6px 8px;
+  background: #1a1a1a;
+  border: 1px solid #444;
+  color: #fff;
+  font-size: 12px;
+  appearance: none;
+  cursor: pointer;
+}
+
+.selectWrapper svg {
+  position: absolute;
+  right: 8px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #888;
+  pointer-events: none;
+}
+
+.textInput {
+  flex: 1;
+  padding: 6px 8px;
+  background: #1a1a1a;
+  border: 1px solid #444;
+  color: #fff;
+  font-size: 12px;
+}
+
+.textInput:focus {
+  outline: none;
+  border-color: #0066cc;
+}
+
+.textInput::placeholder {
+  color: #666;
+}
+
+/* Stream key */
+.streamKeyWrapper {
+  flex: 1;
+  display: flex;
+  gap: 4px;
+}
+
+.streamKeyWrapper .textInput {
+  flex: 1;
+}
+
+.visibilityBtn {
+  padding: 6px 8px;
+  background: #3a3a3a;
+  border: 1px solid #444;
+  color: #888;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.visibilityBtn:hover {
+  background: #4a4a4a;
+  color: #fff;
+}
+
+/* Advanced button row */
+.advancedRow {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 12px;
+}
+
+.advancedBtn {
+  padding: 6px 16px;
+  background: linear-gradient(to bottom, #4a4a4a, #3a3a3a);
+  border: 1px solid #555;
+  color: #fff;
+  font-size: 11px;
+  cursor: pointer;
+}
+
+.advancedBtn:hover {
+  background: linear-gradient(to bottom, #5a5a5a, #4a4a4a);
+}
+
+/* Use Stream 1 Quality row */
+.useStream1Row {
+  display: flex;
+  justify-content: center;
+  padding: 12px 0;
+}
+
+/* Divider */
+.divider {
+  height: 1px;
+  background: #444;
+  margin: 12px 0;
+}
+
+/* Quality row */
+.qualityRow {
+  flex: 1;
+  display: flex;
+  gap: 4px;
+}
+
+.qualityRow .selectWrapper {
+  flex: 1;
+}
+
+.settingsBtn {
+  padding: 6px 8px;
+  background: #3a3a3a;
+  border: 1px solid #444;
+  color: #888;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.settingsBtn:hover:not(:disabled) {
+  background: #4a4a4a;
+  color: #fff;
+}
+
+.settingsBtn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Disabled select */
+.selectWrapper select:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Application row */
+.applicationRow {
+  flex: 1;
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.applicationRow .selectWrapper {
+  width: 120px;
+  flex: 0 0 auto;
+}
+
+.checkbox {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+  font-size: 12px;
+  color: #ccc;
+}
+
+.checkbox input {
+  width: 14px;
+  height: 14px;
+  accent-color: #0066cc;
+}
+
+/* Footer */
+.footer {
+  display: flex;
+  gap: 8px;
+  padding: 12px;
+  background: #252525;
+  border-top: 1px solid #444;
+}
+
+.footerBtn {
+  padding: 8px 16px;
+  background: #0066cc;
+  border: 1px solid #0077dd;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.1s ease;
+}
+
+.footerBtn:hover {
+  background: #0077dd;
+}
+
+.footerBtnPrimary {
+  padding: 8px 16px;
+  background: #0066cc;
+  border: 1px solid #0077dd;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.1s ease;
+  margin-left: auto;
+}
+
+.footerBtnPrimary:hover {
+  background: #0077dd;
+}
+
+.primaryBtn {
+  padding: 8px 16px;
+  background: linear-gradient(to bottom, #0077dd, #0055aa);
+  border: 1px solid #0066cc;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.1s ease;
+}
+
+.primaryBtn:hover {
+  background: linear-gradient(to bottom, #0088ee, #0066bb);
+}
+
+.secondaryBtn {
+  padding: 8px 16px;
+  background: linear-gradient(to bottom, #4a4a4a, #3a3a3a);
+  border: 1px solid #555;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.1s ease;
+}
+
+.secondaryBtn:hover {
+  background: linear-gradient(to bottom, #5a5a5a, #4a4a4a);
+}
+
+/* LiveLAN Panel */
+.liveLanPanel {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+  gap: 20px;
+}
+
+.liveLanLogo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  line-height: 1;
+}
+
+.liveLanLive {
+  font-size: 48px;
+  font-weight: 900;
+  color: #ff0000;
+  letter-spacing: -2px;
+}
+
+.liveLanText {
+  font-size: 48px;
+  font-weight: 900;
+  color: #0066cc;
+  letter-spacing: -2px;
+}
+
+.viewStreamBtn {
+  padding: 10px 24px;
+  background: linear-gradient(to bottom, #4a4a4a, #3a3a3a);
+  border: 1px solid #555;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.1s ease;
+}
+
+.viewStreamBtn:hover {
+  background: linear-gradient(to bottom, #5a5a5a, #4a4a4a);
+}
+
+/* Advanced Settings Dialog */
+.advancedDialog {
+  background: #2a2a2a;
+  border: 1px solid #444;
+  width: 400px;
+  max-width: 95vw;
+  max-height: 90vh;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.5);
+}
+
+.advancedContent {
+  padding: 16px;
+  overflow-y: auto;
+  flex: 1;
+}
+
+.advancedSection {
+  margin-bottom: 20px;
+}
+
+.advancedSection:last-child {
+  margin-bottom: 0;
+}
+
+.advancedSection h3 {
+  font-size: 13px;
+  font-weight: 600;
+  color: #0099ff;
+  margin: 0 0 12px 0;
+  padding-bottom: 6px;
+  border-bottom: 1px solid #333;
+}
+
+.advancedFooter {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  padding: 12px;
+  background: #252525;
+  border-top: 1px solid #444;
+}
